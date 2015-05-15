@@ -26,7 +26,7 @@ ASysBus uses the Identifier to encode packet type, source and destination. A nod
 
 ## Packet Types
 
-There are three packet types defined
+There are three packet types defined. Please note this definitions differ from the original iSysBus-Protocol.
 
 ### Unicast
 
@@ -42,7 +42,7 @@ Multicast packages are sent to a group of devices. This includes usual control c
 
 | A0 | A1 | A2 | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 | SSR | IDE | B0 | B1 | B2 | B3 | B4 | B5 | B6 | B7 | B8 | B9 | B10 | B11 | B12 | B13 | B14 | B15 | B16 | B17 |
 |----|----|----|----|----|----|----|----|----|----|-----|-----|-----|----|----|----|----|----|----|----|----|----|----|-----|-----|-----|-----|-----|-----|-----|-----|
-| =0 | =1 | M  | U  | L  | T  | I  | C  | A | S  | T   | CAN | CAN | A  | D  | D  | R  | E  | S  | S  | S  | O  | U  | R   | C   | E   | A   | DR  | E   | S   | S   |
+| =1 | =0 | M  | U  | L  | T  | I  | C  | A | S  | T   | CAN | CAN | A  | D  | D  | R  | E  | S  | S  | S  | O  | U  | R   | C   | E   | A   | DR  | E   | S   | S   |
 
 ### Broadcast
 
@@ -50,7 +50,7 @@ Broadcast packages are sent to all devices on the bus. This type is rarely used,
 
 | A0 | A1 | A2 | A3 | A4 | A5 | A6 | A7 | A8 | A9 | A10 | SSR | IDE | B0 | B1 | B2 | B3 | B4 | B5 | B6 | B7 | B8 | B9 | B10 | B11 | B12 | B13 | B14 | B15 | B16 | B17 |
 |----|----|----|----|----|----|----|----|----|----|-----|-----|-----|----|----|----|----|----|----|----|----|----|----|-----|-----|-----|-----|-----|-----|-----|-----|
-| =0 | =0 | B  | R  | O  | A  | D  | C  | A | S  | T   | CAN | CAN | A  | D  | D  | R  | E  | S  | S  | S  | O  | U  | R   | C   | E   | A   | DR  | E   | S   | S   |
+| =0 | =1 | B  | R  | O  | A  | D  | C  | A | S  | T   | CAN | CAN | A  | D  | D  | R  | E  | S  | S  | S  | O  | U  | R   | C   | E   | A   | DR  | E   | S   | S   |
 
 ### Credits
 
