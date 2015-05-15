@@ -15,7 +15,7 @@ ASysBus consists of three main parts:
   * State: First PCB designs done, prototype built. 
 * ASysBus-Library
   * Description: A Arduino library handling CAN communication, protocol handling, etc
-  * State: First contact to MCP2515 OK, receiving raw data from existing Bus OK 
+  * State: First contact to MCP2515 OK, receiving and sending valid bus-messages OK 
 * Modules
   * Description: A module consists of an PCB and protocol description enabling advanced control scenarios like blind or roller shutter motor control, GUI control, etc. Also modules can act as gateway to other networks like radio based control systems or ethernet.
   * State: Heap of cables representing roller shutter motor control dangling from a window… 
