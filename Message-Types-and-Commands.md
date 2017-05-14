@@ -19,7 +19,6 @@ Messages can carry command + max 7 bytes of payload
 | Command | Length (bytes) | Purpose                                 |
 |---------|----------------|-----------------------------------------|
 | 0x21    | 0              | Node has booted                         |
-| 0x30    | TBD            | Change node ident                       |
 | 0x40    | 0              | Request state                           |
 | 0x50    | 0              | 0 Bit Message (e.g. S0-Sensor)          |
 | 0x51    | 1              | 1 Bit Message (e.g. on/off)             |
@@ -28,6 +27,7 @@ Messages can carry command + max 7 bytes of payload
 | 0x71    | 0              | PONG                                    |
 | 0x80    | 2              | READ_CONFIG                             |
 | 0x81    | 3              | WRITE_CONFIG                            |
+| 0x82    | 2              | REIDENT                                 |
 | 0xA0    | 2              | Temperature                             |
 | 0xA1    | 1              | Humidity                                |
 | 0xA2    | 2              | Pressure                                |
